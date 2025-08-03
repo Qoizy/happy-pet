@@ -8,7 +8,7 @@ const PetSectionFeatures = () => {
   return (
     <div className="pt-4 pb-12">
       <div
-        className="bg-black flex flex-col md:flex-row justify-center mt-12 rounded-tl-[30px] rounded-tr-[30px] max-w-5xl mx-auto mb-12 shadow-lg relative"
+        className="bg-black flex flex-col md:flex-row justify-center mt-12 rounded-tl-[30px] rounded-tr-[30px] max-w-4xl mx-auto mb-12 shadow-lg relative"
         data-aos="fade-up"
         data-aos-delay="100"
       >
@@ -68,7 +68,7 @@ const PetSectionFeatures = () => {
       </div>
 
       <div
-        className="max-w-5xl mx-auto mt-8 h-[300px] md:h-[200px] rounded-[30px] p-6 flex flex-col md:flex-row items-center justify-between shadow-lg border-2 border-gray-300 gap-1"
+        className="max-w-4xl mx-auto mt-8 h-[300px] md:h-[200px] rounded-[30px] p-6 flex flex-col md:flex-row items-center justify-between shadow-lg border-2 border-gray-300 gap-1"
         data-aos="fade-up"
         data-aos-delay="200"
       >

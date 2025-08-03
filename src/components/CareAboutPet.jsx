@@ -10,11 +10,11 @@ const CareAboutPet = () => {
       data-aos-delay="200"
     >
       <div className="text-center mb-10">
-        <h2 className="text-2xl sm:text-4xl lg:text-6xl font-bold uppercase">
+        <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold uppercase">
           What Makes Us Care About Pet?
         </h2>
       </div>
-      <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+      <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
         <div className="grid px-8 justify-center">
           <img
             src={dog6}

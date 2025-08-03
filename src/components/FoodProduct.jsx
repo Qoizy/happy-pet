@@ -30,9 +30,9 @@ const FoodProduct = () => {
 
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-[1200px] mx-auto">
+      <div className="max-w-5xl mx-auto">
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
-          <h2 className="text-3xl sm:text-4xl lg:text-6xl uppercase font-bold text-gray-900">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-4xl uppercase font-bold text-gray-900">
             Top Categories & Food Products
           </h2>
 

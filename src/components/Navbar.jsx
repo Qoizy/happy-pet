@@ -36,7 +36,7 @@ const Navbar = () => {
   };
   return (
     <header className="w-full backdrop-blur-md sticky top-0 z-50 shadow-sm">
-      <nav className="max-w-[1200px] mx-auto flex items-center justify-between px-4 lg:px-6 py-4">
+      <nav className="max-w-6xl mx-auto flex items-center justify-between px-3 lg:px-4 py-4">
         <div className="flex items-center">
           <img src={logo} alt="Happy Pet" className="w-[50px]" />
         </div>

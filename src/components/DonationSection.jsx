@@ -11,7 +11,7 @@ const DonationSection = () => {
       data-aos="fade-down"
       data-aos-delay="200"
     >
-      <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10">
+      <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-10">
         <div className="flex-1 text-center lg:text-left">
           <p className="text-green-600 font-semibold text-2xl mb-2">50% OFF</p>
           <h2 className="text-3xl md:text-4xl font-semibold leading-tight text-black mb-4">

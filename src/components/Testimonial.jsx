@@ -51,7 +51,7 @@ const Testimonial = () => {
           ))}
         </div>
 
-        <h2 className="text-2xl sm:text-3xl lg:text-6xl font-bold mb-2">
+        <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-2">
           OUR CLIENT SAYING
         </h2>
         <p className="text-gray-600 mb-8 max-w-xl mx-auto text-sm sm:text-base">

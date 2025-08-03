@@ -6,11 +6,11 @@ const AboutUs = () => {
   return (
     <section className="px-2 sm:px-4 lg:px-6 py-12 overflow-x-hidden">
       <div
-        className="max-w-6xl mx-auto relative items-center justify-center"
+        className="max-w-4xl mx-auto relative items-center justify-center"
         data-aos="fade-left"
         data-aos-delay="200"
       >
-        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 text-left">
+        <h1 className="text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 text-left">
           ABOUT US
         </h1>
 
